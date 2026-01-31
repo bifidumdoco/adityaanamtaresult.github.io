@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya P. Anamta - Strategic Design Showcase</title>
+
+    <!-- Tailwind CSS (Framework untuk Styling) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts (Playfair Display untuk kesan Luxury, Manrope untuk Modern) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library (Untuk animasi scroll yang elegan) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            400: '#D4AF37',
+                            500: '#C5A028',
+                            600: '#B08D26',
+                        },
+                        dark: {
+                            900: '#050505',
+                            800: '#0a0a0a',
+                            700: '#121212'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar agar tidak merusak estetika */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+            color: transparent;
+        }
+    </style>
+</head>
+
+<body class="bg-dark-900 text-stone-200 font-sans antialiased selection:bg-gold-500 selection:text-black">
+
+    <!-- NAVIGATION (Minimalist) -->
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 flex justify-between items-center mix-blend-difference">
+        <div class="text-white font-serif text-xl tracking-widest font-bold">Aditya Putra Anamta<span
+                class="text-gold-400">.</span></div>
+        <div class="text-xs font-bold tracking-[0.2em] uppercase text-white/70 hidden md:block">
+            Submission for PT. Shalee Berkah Jaya
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-screen flex flex-col justify-center items-center text-center px-4 overflow-hidden">
+        <!-- Abstract Background -->
+        <div
+            class="absolute inset-0 z-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop')] bg-cover bg-center grayscale">
+        </div>
+        <div class="absolute inset-0 z-0 bg-gradient-to-b from-dark-900 via-transparent to-dark-900"></div>
+
+        <div class="z-10 max-w-5xl" data-aos="fade-up" data-aos-duration="1500">
+            <p class="text-gold-400 tracking-[0.3em] text-xs md:text-sm font-bold uppercase mb-6">Visual Strategy
+                Portfolio</p>
+            <h1 class="font-serif text-5xl md:text-8xl leading-tight text-white mb-6">
+                Turning Visuals into <br> <span class="italic text-white/90">Market Value</span>.
+            </h1>
+            <div class="w-24 h-[1px] bg-white/30 mx-auto my-8"></div>
+            <p class="text-stone-400 max-w-xl mx-auto font-light text-lg">
+                Design Submission & Strategic Showcase oleh
+                <strong class="text-white font-normal">Aditya Putra Anamta</strong>.
+            </p>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce text-white/30">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- INTRO SECTION -->
+    <section class="py-32 px-6 bg-dark-900 relative">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="font-serif text-4xl md:text-5xl text-white mb-10" data-aos="fade-up">The Philosophy</h2>
+            <p class="text-xl md:text-2xl text-stone-400 font-light leading-relaxed" data-aos="fade-up"
+                data-aos-delay="200">
+                "Dalam showcase ini, saya tidak hanya mendesain kemasan atau booth. Saya membangun
+                <span class="text-gold-400 italic font-serif">kepercayaan</span>. Menggabungkan
+                <strong>Business Mindset</strong> dengan eksekusi visual premium untuk memastikan setiap aset PT. Shalee
+                Berkah Jaya berfungsi sebagai alat konversi yang efektif."
+            </p>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION (MASONRY STYLE) -->
+    <section class="py-20 px-4 md:px-12 bg-dark-800">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 auto-rows-fr">
+
+                <!-- CARD 1: SHENABEE (Large) -->
+                <!-- TIPS: Ganti src gambar di bawah dengan file: 'Shenabee/shenabee logo.png' atau 'Shenabee/shenabee real hd.png' -->
+                <a href="shenabee.html"
+                    class="block group relative md:col-span-2 h-[500px] overflow-hidden bg-dark-700 cursor-pointer"
+                    data-aos="fade-up">
+                    <img src="./Shenabee/shenabee real hd.png" alt="Shenabee Identity"
+                        class="w-full h-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90 transition-opacity duration-500">
+                    </div>
+
+                    <div
+                        class="absolute bottom-0 left-0 p-8 md:p-12 w-full translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                        <div class="flex items-center gap-4 mb-2">
+                            <span
+                                class="text-xs tracking-widest uppercase border border-gold-400/50 text-gold-400 px-3 py-1 rounded-full">Brand
+                                Identity</span>
+                        </div>
+                        <h3 class="font-serif text-4xl text-white mb-2 italic">Shenabee: Pure Honey</h3>
+                        <p class="text-stone-300 font-light max-w-lg mb-4">Tagline: "Healthy From Now"</p>
+                        <p
+                            class="text-stone-400 text-sm max-w-xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100 border-l border-gold-500 pl-4">
+                            Menerjemahkan visi produk madu murni ke dalam identitas visual yang modern. Logo Shenabee
+                            dirancang untuk merepresentasikan kesehatan dan kealamian.
+                        </p>
+                    </div>
+                </a>
+
+                <!-- CARD 2: CHOCODEEP (Tall) -->
+                <!-- TIPS: Ganti src gambar dengan 'chocodeep/choco deep real hd.png' -->
+                <a href="chocodeep.html"
+                    class="block group relative h-[500px] overflow-hidden bg-dark-700 cursor-pointer" data-aos="fade-up"
+                    data-aos-delay="200">
+                    <img src="./chocodeep/choco deep real hd.png" alt="Chocodeep Branding"
+                        class="w-full h-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-70 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90">
+                    </div>
+
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <span class="text-xs tracking-widest uppercase text-stone-400 mb-2 block">Logo & Brand</span>
+                        <h3 class="font-serif text-3xl text-white mb-2">Chocodeep</h3>
+                        <p
+                            class="text-stone-400 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            "Chocolate In Filling". Konsep <em>indulgence</em> untuk pasar premium.
+                        </p>
+                    </div>
+                </a>
+
+                <!-- CARD 3: RANUNA CHIA SEED -->
+                <!-- TIPS: Ganti src gambar dengan 'Chia_seed/chia seed reel hd.png' -->
+                <a href="chiaseed.html"
+                    class="block group relative h-[600px] overflow-hidden bg-dark-700 cursor-pointer"
+                    data-aos="fade-up">
+                    <img src="./Chia_seed/chia seed reel hd.png" alt="Ranuna Chia Seed"
+                        class="w-full h-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80">
+                    </div>
+
+                    <div class="absolute top-8 right-8 text-right">
+                        <span class="text-5xl font-serif text-outline font-bold opacity-30">01</span>
+                    </div>
+
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <span class="text-xs tracking-widest uppercase text-green-400 mb-2 block">Packaging R&D</span>
+                        <h3 class="font-serif text-3xl text-white mb-2">Ranuna Chia Seed</h3>
+                        <p class="text-stone-300 text-sm font-light">Organic Research & Clean Design. Fokus pada
+                            transparansi kualitas.</p>
+                    </div>
+                </a>
+
+                <!-- CARD 4: RANUNA OLIVE OIL -->
+                <!-- TIPS: Ganti src gambar dengan 'minyak_zaitun/minyak zaitun real hd.png' -->
+                <a href="oliveoil.html"
+                    class="block group relative h-[600px] overflow-hidden bg-dark-700 cursor-pointer" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <img src="./minyak_zaitun/minyak zaitun real hd.png" alt="Ranuna Olive Oil"
+                        class="w-full h-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80">
+                    </div>
+
+                    <div class="absolute top-8 right-8 text-right">
+                        <span class="text-5xl font-serif text-outline font-bold opacity-30">02</span>
+                    </div>
+
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <span class="text-xs tracking-widest uppercase text-yellow-400 mb-2 block">Packaging R&D</span>
+                        <h3 class="font-serif text-3xl text-white mb-2">Ranuna Olive Oil</h3>
+                        <p class="text-stone-300 text-sm font-light">Premium Herbal Aesthetic. Kombinasi warna emas dan
+                            hijau zaitun.</p>
+                    </div>
+                </a>
+
+                <!-- CARD 5: MARKETING CAMPAIGN (Booth + Flyer) - Vertical Stack -->
+                <div class="flex flex-col gap-8 h-[600px]">
+                    <!-- Booth -->
+                    <!-- TIPS: Ganti src gambar dengan 'booth/ranuna booth tampak depan.png' -->
+                    <a href="booth.html"
+                        class="block group relative flex-1 overflow-hidden bg-dark-700 cursor-pointer rounded-none"
+                        data-aos="fade-left" data-aos-delay="200">
+                        <img src="./booth/ranuna booth tampak depan-Photoroom.jpg" alt="Exhibition Booth"
+                            class="w-full h-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-70 group-hover:opacity-100">
+                        <div
+                            class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors duration-500">
+                        </div>
+                        <div class="absolute bottom-6 left-6">
+                            <h3 class="font-serif text-2xl text-white">Spatial Design</h3>
+                            <p class="text-xs text-stone-300 uppercase tracking-wider">Halal Fair Booth</p>
+                        </div>
+                    </a>
+
+                    <!-- Flyer -->
+                    <!-- TIPS: Ganti src gambar dengan 'flyer/flyer ramadhan.png' -->
+                    <a href="flyer.html"
+                        class="block group relative flex-1 overflow-hidden bg-dark-700 cursor-pointer rounded-none"
+                        data-aos="fade-left" data-aos-delay="300">
+                        <img src="./flyer/flyer ramadhan.png" alt="Flyer Ramadhan"
+                            class="w-full h-full object-contain transition-transform duration-1000 group-hover:scale-105 opacity-70 group-hover:opacity-100">
+                        <div
+                            class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors duration-500">
+                        </div>
+                        <div class="absolute bottom-6 left-6">
+                            <h3 class="font-serif text-2xl text-white">Digital Campaign</h3>
+                            <p class="text-xs text-stone-300 uppercase tracking-wider">Ramadhan Series</p>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CLOSING / OBJECTIVE MET -->
+    <footer class="py-32 px-6 bg-dark-900 text-center border-t border-stone-800">
+        <div class="container mx-auto max-w-3xl" data-aos="fade-up">
+            <h2 class="font-serif text-5xl md:text-6xl text-white mb-8">Objective Met.</h2>
+            <div class="w-16 h-1 bg-gold-500 mx-auto mb-10"></div>
+            <p class="text-lg text-stone-400 leading-relaxed mb-12 font-light">
+                Seluruh ruang lingkup pekerjaan telah terpenuhi: mulai dari konstruksi
+                <span class="text-white">Brand Identity</span>,
+                <span class="text-white">Packaging R&D</span>, hingga
+                <span class="text-white">Integrated Marketing</span>.
+                Saya siap membawa pendekatan strategis ini ke dalam tim Anda.
+            </p>
+
+            <div class="mt-16">
+                <p class="text-2xl font-serif text-white italic">Aditya Putra Anamta</p>
+                <p class="text-xs text-gold-400 uppercase tracking-[0.2em] mt-2">Creative Design & Digital Business
+                    Practitioner</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize AOS Animation -->
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 1000,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booth Design Detail - Aditya P. Anamta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Manrope', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                    colors: { gold: { 400: '#D4AF37', 500: '#C5A028' }, dark: { 900: '#050505', 800: '#0a0a0a', 700: '#121212' } }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-dark-900 text-stone-200 font-sans antialiased">
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 flex justify-between items-center bg-dark-900/80 backdrop-blur-md">
+        <a href="index.html"
+            class="text-white font-serif text-lg tracking-widest hover:text-gold-400 transition-colors">← Back to
+            Portfolio</a>
+        <div class="text-white font-serif text-xl font-bold">Spatial Design<span class="text-gold-400">.</span></div>
+    </nav>
+
+    <header class="pt-40 pb-20 px-6 text-center">
+        <h1 class="font-serif text-5xl md:text-7xl text-white mb-6" data-aos="fade-up">Halal Fair Booth</h1>
+        <p class="text-gold-400 tracking-[0.3em] uppercase text-sm" data-aos="fade-up" data-aos-delay="100">Exhibition &
+            Spatial Experience</p>
+    </header>
+
+    <section class="max-w-3xl mx-auto px-6 mb-24" data-aos="fade-up" data-aos-delay="200">
+        <div class="border-l border-gold-500 pl-8">
+            <h2 class="font-serif text-3xl text-white mb-6">The Design Philosophy</h2>
+            <p class="text-stone-400 text-lg leading-relaxed mb-6">
+                Dalam desain ruang (spatial design), tujuannya bukan sekadar estetika, tapi **Flow & Experience**. Booth
+                ini dirancang untuk "mengundang" pengunjung masuk.
+            </p>
+            <p class="text-stone-400 text-lg leading-relaxed">
+                Layout terbuka memastikan visibilitas produk maksimum dari berbagai sudut. Penggunaan material kayu dan
+                pencahayaan hangat menciptakan atmosfer yang ramah namun tetap profesional, mencerminkan nilai-nilai
+                Islami yang modern dan terbuka.
+            </p>
+        </div>
+    </section>
+
+    <section class="px-6 pb-32">
+        <div class="container mx-auto">
+            <h3 class="text-center font-serif text-2xl text-white mb-12">Project Assets Showcase</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="group relative overflow-hidden bg-dark-800 rounded-sm h-[400px] flex items-center justify-center p-0 border border-white/5 hover:border-gold-500/30 transition-colors"
+                    data-aos="fade-up">
+                    <img src="./booth/ranuna booth tampak depan-Photoroom.jpg" alt="Booth Front View"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+                <div class="group relative overflow-hidden bg-dark-800 rounded-sm h-[400px] flex items-center justify-center p-0 border border-white/5 hover:border-gold-500/30 transition-colors"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <img src="./booth/Gemini_Generated_Image_5vz6nv5vz6nv5vz6-Photoroom.jpg"
+                        alt="Booth Alternative View"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center pb-20">
+        <a href="index.html"
+            class="inline-block px-10 py-4 border border-stone-700 text-stone-400 hover:text-white hover:border-gold-400 transition-all uppercase tracking-widest text-xs">
+            Back to Home
+        </a>
+    </footer>
+    <script>AOS.init({ once: true, duration: 1000 });</script>
+</body>
+
+</html>
